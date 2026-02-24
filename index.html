@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Application Tracker</title>
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Outfit:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+<style>
+    *{
+        font-family: "Inter", sans-serif;}
+</style>
+</head>
+<body class="bg-gray-100 p-8">
+    <header class="w-[80%] mx-auto">
+        <h1 class="text-4xl font-bold py-4 px-4">Job Application Tracker</h1>
+        <div class="grid grid-cols-3 gap-10">
+            <div class="bg-white p-4 rounded-xl"><p class="font-bold">Total</p>
+                <p id="total" class="font-bold">8</p></div>
+            <div class="bg-white p-4 rounded-xl"><p class="font-bold">INTERVIEW</p>
+                <p id="intCount" class="text-green-600 font-bold">0</p></div>
+            <div class="bg-white p-4 rounded-xl"><p class="font-bold">REJECTED</p>
+                <p id="rejCount" class="text-red-600 font-bold">0</p></div>
+        </div>
+    </header>
+   <hr class="my-5 w-[80%] mx-auto text-gray-400">
+<div class="max-w-4xl mx-auto">
+    <div class="flex justify-between items-center mb-4">
+        <h3 class="text-2xl font-bold">Available Jobs</h3>
+            <span id="tabCount" class="text-sm text-gray-500 ml-170">8</span>
+           <span class="text-sm text-gray-500">Jobs</span> 
+    </div>
+    <div class="flex gap-3 mb-6">
+        <button id="allTab" onclick="changeTab('all')" class="bg-blue-600 text-white px-4 py-1 cursor-pointer rounded">All</button>
+        <button id="interviewTab" onclick="changeTab('interview')" class="bg-white border px-4 py-1 cursor-pointer rounded">Interview</button>
+        <button id="rejectedTab" onclick="changeTab('rejected')" class="bg-white border px-4 py-1 cursor-pointer rounded">Rejected</button>
+    </div>
+    
+    <div id="jobContainer"></div>
+    <script src="log.js"></script>
+</body>
+</html>
